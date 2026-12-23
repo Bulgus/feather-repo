@@ -59,6 +59,14 @@
       "localizedDescription": "LBC Watch",
       "versions": [
         {
+          "version": "1.0.10",
+          "buildVersion": "10",
+          "date": "2026-12-23T11:34:25Z",
+          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-10/fr.bulgus.lbcwatch-1.0-10.ipa",
+          "size": 375339,
+          "localizedDescription": "[main] Premier passage : toutes les annonces en ligne sont jugées, quelle que soit leur ancienneté"
+        },
+        {
           "version": "1.0.9",
           "buildVersion": "9",
           "date": "2026-12-23T11:34:06Z",
