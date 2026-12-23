@@ -59,6 +59,14 @@
       "localizedDescription": "LBC Watch",
       "versions": [
         {
+          "version": "1.0.11",
+          "buildVersion": "11",
+          "date": "2026-12-23T11:41:23Z",
+          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-11/fr.bulgus.lbcwatch-1.0-11.ipa",
+          "size": 391074,
+          "localizedDescription": "[claude/loving-babbage-8eur3r] Barre de progression par recherche (web + iOS) : lues, triées, photos, jugées"
+        },
+        {
           "version": "1.0.12",
           "buildVersion": "12",
           "date": "2026-12-23T11:41:20Z",
