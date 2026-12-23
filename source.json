@@ -147,6 +147,14 @@
       "localizedDescription": "Cider Remote",
       "versions": [
         {
+          "version": "1.0.3",
+          "buildVersion": "3",
+          "date": "2026-12-23T18:06:09Z",
+          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.aime.cider-remote-1.0-3/fr.aime.cider-remote-1.0-3.ipa",
+          "size": 612714,
+          "localizedDescription": "[main] Télécommande : builds publiées sur la source Feather"
+        },
+        {
           "version": "1.0.2",
           "buildVersion": "2",
           "date": "2026-12-23T18:04:07Z",
