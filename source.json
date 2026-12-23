@@ -59,6 +59,14 @@
       "localizedDescription": "LBC Watch",
       "versions": [
         {
+          "version": "1.0.20",
+          "buildVersion": "20",
+          "date": "2026-12-23T16:59:29Z",
+          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-20/fr.bulgus.lbcwatch-1.0-20.ipa",
+          "size": 411188,
+          "localizedDescription": "[main] Réglages : part de l'abonnement Claude consommée par l'app seule (5 h et semaine), estimée par calibration"
+        },
+        {
           "version": "1.0.19",
           "buildVersion": "19",
           "date": "2026-12-23T16:59:27Z",
@@ -129,14 +137,6 @@
           "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-12/fr.bulgus.lbcwatch-1.0-12.ipa",
           "size": 391074,
           "localizedDescription": "[main] Barre de progression par recherche (web + iOS) : lues, triées, photos, jugées"
-        },
-        {
-          "version": "1.0.10",
-          "buildVersion": "10",
-          "date": "2026-12-23T11:34:25Z",
-          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-10/fr.bulgus.lbcwatch-1.0-10.ipa",
-          "size": 375339,
-          "localizedDescription": "[main] Premier passage : toutes les annonces en ligne sont jugées, quelle que soit leur ancienneté"
         }
       ]
     }
