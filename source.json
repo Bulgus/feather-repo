@@ -51,6 +51,22 @@
           "localizedDescription": "[claude/modest-lamport-srw3fn] Publication Feather via publish-ipa.yml"
         }
       ]
+    },
+    {
+      "name": "LBC Watch",
+      "bundleIdentifier": "fr.bulgus.lbcwatch",
+      "developerName": "Aimé",
+      "localizedDescription": "LBC Watch",
+      "versions": [
+        {
+          "version": "1.0.4",
+          "buildVersion": "4",
+          "date": "2026-12-23T08:14:54Z",
+          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-4/fr.bulgus.lbcwatch-1.0-4.ipa",
+          "size": 353159,
+          "localizedDescription": "[main] build manuel"
+        }
+      ]
     }
   ],
   "news": []
