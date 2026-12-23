@@ -59,6 +59,14 @@
       "localizedDescription": "LBC Watch",
       "versions": [
         {
+          "version": "1.0.17",
+          "buildVersion": "17",
+          "date": "2026-12-23T16:53:16Z",
+          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-17/fr.bulgus.lbcwatch-1.0-17.ipa",
+          "size": 408773,
+          "localizedDescription": "[claude/loving-babbage-8eur3r] Réglages : utilisation de l'abonnement Claude (session 5 h et semaine), web et iOS"
+        },
+        {
           "version": "1.0.16",
           "buildVersion": "16",
           "date": "2026-12-23T16:51:23Z",
@@ -129,14 +137,6 @@
           "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-8/fr.bulgus.lbcwatch-1.0-8.ipa",
           "size": 375318,
           "localizedDescription": "[main] Pagination : on lit toutes les pages jusqu'à rejoindre l'historique (rien n'est raté)"
-        },
-        {
-          "version": "1.0.7",
-          "buildVersion": "7",
-          "date": "2026-12-23T09:42:57Z",
-          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-7/fr.bulgus.lbcwatch-1.0-7.ipa",
-          "size": 375318,
-          "localizedDescription": "[claude/loving-babbage-8eur3r] Pagination : on lit toutes les pages jusqu'à rejoindre l'historique (rien n'est raté)"
         }
       ]
     }
