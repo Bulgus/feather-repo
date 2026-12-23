@@ -59,6 +59,14 @@
       "localizedDescription": "LBC Watch",
       "versions": [
         {
+          "version": "1.0.7",
+          "buildVersion": "7",
+          "date": "2026-12-23T09:42:57Z",
+          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-7/fr.bulgus.lbcwatch-1.0-7.ipa",
+          "size": 375318,
+          "localizedDescription": "[claude/loving-babbage-8eur3r] Pagination : on lit toutes les pages jusqu'à rejoindre l'historique (rien n'est raté)"
+        },
+        {
           "version": "1.0.5",
           "buildVersion": "5",
           "date": "2026-12-23T08:55:52Z",
