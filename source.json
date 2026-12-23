@@ -59,6 +59,14 @@
       "localizedDescription": "LBC Watch",
       "versions": [
         {
+          "version": "1.0.9",
+          "buildVersion": "9",
+          "date": "2026-12-23T11:34:06Z",
+          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-9/fr.bulgus.lbcwatch-1.0-9.ipa",
+          "size": 375339,
+          "localizedDescription": "[claude/loving-babbage-8eur3r] Premier passage : toutes les annonces en ligne sont jugées, quelle que soit leur ancienneté"
+        },
+        {
           "version": "1.0.8",
           "buildVersion": "8",
           "date": "2026-12-23T09:43:04Z",
