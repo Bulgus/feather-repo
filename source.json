@@ -59,6 +59,14 @@
       "localizedDescription": "LBC Watch",
       "versions": [
         {
+          "version": "1.0.24",
+          "buildVersion": "24",
+          "date": "2026-12-23T20:15:18Z",
+          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-24/fr.bulgus.lbcwatch-1.0-24.ipa",
+          "size": 414123,
+          "localizedDescription": "[main] Part de l'app : avancement de la calibration, mise en page iPhone aérée"
+        },
+        {
           "version": "1.0.23",
           "buildVersion": "23",
           "date": "2026-12-23T20:15:13Z",
@@ -129,14 +137,6 @@
           "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-15/fr.bulgus.lbcwatch-1.0-15.ipa",
           "size": 393187,
           "localizedDescription": "[claude/loving-babbage-8eur3r] Annonces vendues écartées d'office (onglet Vendues) ; tri du fil : meilleures d'abord par défaut, récentes, prix"
-        },
-        {
-          "version": "1.0.13",
-          "buildVersion": "13",
-          "date": "2026-12-23T15:58:52Z",
-          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-13/fr.bulgus.lbcwatch-1.0-13.ipa",
-          "size": 392468,
-          "localizedDescription": "[claude/loving-babbage-8eur3r] Scan complet par tranches reprenables, largeur d'abord, re-scan périodique, annonces retirées, requêtes redondantes, récap d'alertes, « pourquoi » par annonce, test de pagination"
         }
       ]
     },
