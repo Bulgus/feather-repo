@@ -59,6 +59,14 @@
       "localizedDescription": "LBC Watch",
       "versions": [
         {
+          "version": "1.0.5",
+          "buildVersion": "5",
+          "date": "2026-12-23T08:55:52Z",
+          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-5/fr.bulgus.lbcwatch-1.0-5.ipa",
+          "size": 375258,
+          "localizedDescription": "[claude/loving-babbage-8eur3r] App iOS : file d'attente Leboncoin et journal Tout / Erreurs seulement dans les Réglages"
+        },
+        {
           "version": "1.0.6",
           "buildVersion": "6",
           "date": "2026-12-23T08:55:50Z",
