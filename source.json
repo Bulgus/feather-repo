@@ -59,6 +59,14 @@
       "localizedDescription": "LBC Watch",
       "versions": [
         {
+          "version": "1.0.22",
+          "buildVersion": "22",
+          "date": "2026-12-23T17:39:07Z",
+          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-22/fr.bulgus.lbcwatch-1.0-22.ipa",
+          "size": 414388,
+          "localizedDescription": "[main] Badge « attente du quota IA » quand la préparation, le tri ou les photos attendent le quota du jour (web + iOS)"
+        },
+        {
           "version": "1.0.21",
           "buildVersion": "21",
           "date": "2026-12-23T17:39:05Z",
@@ -129,14 +137,6 @@
           "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-14/fr.bulgus.lbcwatch-1.0-14.ipa",
           "size": 392468,
           "localizedDescription": "[main] Scan complet par tranches reprenables, largeur d'abord, re-scan périodique, annonces retirées, requêtes redondantes, récap d'alertes, « pourquoi » par annonce, test de pagination"
-        },
-        {
-          "version": "1.0.11",
-          "buildVersion": "11",
-          "date": "2026-12-23T11:41:23Z",
-          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-11/fr.bulgus.lbcwatch-1.0-11.ipa",
-          "size": 391074,
-          "localizedDescription": "[claude/loving-babbage-8eur3r] Barre de progression par recherche (web + iOS) : lues, triées, photos, jugées"
         }
       ]
     }
