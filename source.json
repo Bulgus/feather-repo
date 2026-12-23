@@ -59,6 +59,14 @@
       "localizedDescription": "LBC Watch",
       "versions": [
         {
+          "version": "1.0.15",
+          "buildVersion": "15",
+          "date": "2026-12-23T16:51:17Z",
+          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-15/fr.bulgus.lbcwatch-1.0-15.ipa",
+          "size": 393187,
+          "localizedDescription": "[claude/loving-babbage-8eur3r] Annonces vendues écartées d'office (onglet Vendues) ; tri du fil : meilleures d'abord par défaut, récentes, prix"
+        },
+        {
           "version": "1.0.13",
           "buildVersion": "13",
           "date": "2026-12-23T15:58:52Z",
@@ -129,14 +137,6 @@
           "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-5/fr.bulgus.lbcwatch-1.0-5.ipa",
           "size": 375258,
           "localizedDescription": "[claude/loving-babbage-8eur3r] App iOS : file d'attente Leboncoin et journal Tout / Erreurs seulement dans les Réglages"
-        },
-        {
-          "version": "1.0.6",
-          "buildVersion": "6",
-          "date": "2026-12-23T08:55:50Z",
-          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-6/fr.bulgus.lbcwatch-1.0-6.ipa",
-          "size": 375257,
-          "localizedDescription": "[main] App iOS : file d'attente Leboncoin et journal Tout / Erreurs seulement dans les Réglages"
         }
       ]
     }
