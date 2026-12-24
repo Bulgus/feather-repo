@@ -147,6 +147,14 @@
       "localizedDescription": "Cider Remote",
       "versions": [
         {
+          "version": "1.0.4",
+          "buildVersion": "4",
+          "date": "2026-12-24T12:49:19Z",
+          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.aime.cider-remote-1.0-4/fr.aime.cider-remote-1.0-4.ipa",
+          "size": 612564,
+          "localizedDescription": "[claude/happy-einstein-gx5n3a] Textes de l'app et du plugin plus courts et cohérents ; textes invités d'origine rétablis"
+        },
+        {
           "version": "1.0.3",
           "buildVersion": "3",
           "date": "2026-12-23T18:06:09Z",
