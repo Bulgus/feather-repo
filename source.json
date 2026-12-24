@@ -59,6 +59,14 @@
       "localizedDescription": "LBC Watch",
       "versions": [
         {
+          "version": "1.0.28",
+          "buildVersion": "28",
+          "date": "2026-12-24T11:12:21Z",
+          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-28/fr.bulgus.lbcwatch-1.0-28.ipa",
+          "size": 474138,
+          "localizedDescription": "[main] Notifications sur l'iPhone par réveil en arrière-plan, sans push Apple"
+        },
+        {
           "version": "1.0.27",
           "buildVersion": "27",
           "date": "2026-12-24T11:12:17Z",
@@ -129,14 +137,6 @@
           "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-19/fr.bulgus.lbcwatch-1.0-19.ipa",
           "size": 411188,
           "localizedDescription": "[claude/loving-babbage-8eur3r] Réglages : part de l'abonnement Claude consommée par l'app seule (5 h et semaine), estimée par calibration"
-        },
-        {
-          "version": "1.0.18",
-          "buildVersion": "18",
-          "date": "2026-12-23T16:53:18Z",
-          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-18/fr.bulgus.lbcwatch-1.0-18.ipa",
-          "size": 408773,
-          "localizedDescription": "[main] Réglages : utilisation de l'abonnement Claude (session 5 h et semaine), web et iOS"
         }
       ]
     },
