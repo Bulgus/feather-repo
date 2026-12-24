@@ -59,6 +59,14 @@
       "localizedDescription": "LBC Watch",
       "versions": [
         {
+          "version": "1.0.29",
+          "buildVersion": "29",
+          "date": "2026-12-24T13:01:43Z",
+          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-29/fr.bulgus.lbcwatch-1.0-29.ipa",
+          "size": 474758,
+          "localizedDescription": "[claude/loving-babbage-8eur3r] Textes de l'interface : plus courts, impersonnels, identiques sur web et iOS"
+        },
+        {
           "version": "1.0.28",
           "buildVersion": "28",
           "date": "2026-12-24T11:12:21Z",
@@ -129,14 +137,6 @@
           "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-20/fr.bulgus.lbcwatch-1.0-20.ipa",
           "size": 411188,
           "localizedDescription": "[main] Réglages : part de l'abonnement Claude consommée par l'app seule (5 h et semaine), estimée par calibration"
-        },
-        {
-          "version": "1.0.19",
-          "buildVersion": "19",
-          "date": "2026-12-23T16:59:27Z",
-          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-19/fr.bulgus.lbcwatch-1.0-19.ipa",
-          "size": 411188,
-          "localizedDescription": "[claude/loving-babbage-8eur3r] Réglages : part de l'abonnement Claude consommée par l'app seule (5 h et semaine), estimée par calibration"
         }
       ]
     },
