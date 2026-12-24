@@ -59,6 +59,14 @@
       "localizedDescription": "LBC Watch",
       "versions": [
         {
+          "version": "1.0.25",
+          "buildVersion": "25",
+          "date": "2026-12-24T11:05:54Z",
+          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-25/fr.bulgus.lbcwatch-1.0-25.ipa",
+          "size": 430916,
+          "localizedDescription": "[claude/loving-babbage-8eur3r] Trois boucles indépendantes, cote du marché, migrations, et dépôt restructuré"
+        },
+        {
           "version": "1.0.24",
           "buildVersion": "24",
           "date": "2026-12-23T20:15:18Z",
@@ -129,14 +137,6 @@
           "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-16/fr.bulgus.lbcwatch-1.0-16.ipa",
           "size": 393186,
           "localizedDescription": "[main] Annonces vendues écartées d'office (onglet Vendues) ; tri du fil : meilleures d'abord par défaut, récentes, prix"
-        },
-        {
-          "version": "1.0.15",
-          "buildVersion": "15",
-          "date": "2026-12-23T16:51:17Z",
-          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.bulgus.lbcwatch-1.0-15/fr.bulgus.lbcwatch-1.0-15.ipa",
-          "size": 393187,
-          "localizedDescription": "[claude/loving-babbage-8eur3r] Annonces vendues écartées d'office (onglet Vendues) ; tri du fil : meilleures d'abord par défaut, récentes, prix"
         }
       ]
     },
