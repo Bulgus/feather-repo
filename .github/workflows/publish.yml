@@ -14,6 +14,9 @@ on:
       prebuild:      { required: false, type: string, default: "" }   # commandes shell avant xcodebuild
       xcode_version: { required: false, type: string, default: "" }   # ex: "27" ; vide = Xcode par défaut du runner
       runner:        { required: false, type: string, default: macos-latest }
+    secrets:
+      FEATHER_TOKEN: { required: false }
+      NTFY_URL:      { required: false }
 
 jobs:
   build:
@@ -68,4 +71,6 @@ jobs:
       app_name: ${{ inputs.app_name }}
       version: ${{ needs.build.outputs.version }}
       build: ${{ needs.build.outputs.build }}
-    secrets: inherit
+    secrets:
+      FEATHER_TOKEN: ${{ secrets.FEATHER_TOKEN }}
+      NTFY_URL: ${{ secrets.NTFY_URL }}
