@@ -147,6 +147,14 @@
       "localizedDescription": "Cider Remote",
       "versions": [
         {
+          "version": "1.0.5",
+          "buildVersion": "5",
+          "date": "2026-12-31T09:04:04Z",
+          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.aime.cider-remote-1.0-5/fr.aime.cider-remote-1.0-5.ipa",
+          "size": 612564,
+          "localizedDescription": "[main] Soirée gardée d'une version à l'autre (~/.cider-party) ; doublons retirés de la file ; 1 demande toutes les 2 h, MAX_AHEAD 12"
+        },
+        {
           "version": "1.0.4",
           "buildVersion": "4",
           "date": "2026-12-24T12:49:19Z",
