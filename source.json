@@ -147,6 +147,14 @@
       "localizedDescription": "Cider Remote",
       "versions": [
         {
+          "version": "1.0.7",
+          "buildVersion": "7",
+          "date": "2026-12-31T17:52:27Z",
+          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.aime.cider-remote-1.0-7/fr.aime.cider-remote-1.0-7.ipa",
+          "size": 634000,
+          "localizedDescription": "[main] Page /countdown : compte à rebours du nouvel an"
+        },
+        {
           "version": "1.0.6",
           "buildVersion": "6",
           "date": "2026-12-31T16:39:33Z",
