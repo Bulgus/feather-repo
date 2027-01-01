@@ -147,6 +147,14 @@
       "localizedDescription": "Cider Remote",
       "versions": [
         {
+          "version": "1.0.8",
+          "buildVersion": "8",
+          "date": "2027-01-01T00:33:18Z",
+          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.aime.cider-remote-1.0-8/fr.aime.cider-remote-1.0-8.ipa",
+          "size": 644999,
+          "localizedDescription": "[claude/happy-einstein-gx5n3a] Déplacement dans la file réparé ; tri par ajout récent dans les playlists"
+        },
+        {
           "version": "1.0.7",
           "buildVersion": "7",
           "date": "2026-12-31T17:52:27Z",
