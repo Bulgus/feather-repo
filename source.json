@@ -147,6 +147,14 @@
       "localizedDescription": "Cider Remote",
       "versions": [
         {
+          "version": "1.0.13",
+          "buildVersion": "13",
+          "date": "2027-01-02T09:58:57Z",
+          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.aime.cider-remote-1.0-13/fr.aime.cider-remote-1.0-13.ipa",
+          "size": 647535,
+          "localizedDescription": "[main] Texte invité : « Trop tard, il passe… »"
+        },
+        {
           "version": "1.0.12",
           "buildVersion": "12",
           "date": "2027-01-02T09:54:24Z",
