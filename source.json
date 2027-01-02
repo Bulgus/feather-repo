@@ -147,6 +147,14 @@
       "localizedDescription": "Cider Remote",
       "versions": [
         {
+          "version": "1.0.12",
+          "buildVersion": "12",
+          "date": "2027-01-02T09:54:24Z",
+          "downloadURL": "https://github.com/Bulgus/feather-repo/releases/download/fr.aime.cider-remote-1.0-12/fr.aime.cider-remote-1.0-12.ipa",
+          "size": 647534,
+          "localizedDescription": "[claude/happy-einstein-gx5n3a] Invités : retirer sa demande et en refaire une ; pause des demandes jusqu'à la prochaine playlist (app)"
+        },
+        {
           "version": "1.0.9",
           "buildVersion": "9",
           "date": "2027-01-01T00:35:35Z",
